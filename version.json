@@ -1,1 +1,9 @@
-{}
+{
+    "latest":  "1.5.0",
+    "code":  6,
+    "notes":  "Updates now work like Solarcide: the app checks by itself and offers Update now, anywhere with internet.",
+    "android":  "https://github.com/xgravebornx/pain-tracker-releases/releases/download/v1.5.0/pain-tracker.apk",
+    "sha256":  "99E5E62311A935330167FACF8E7A7DA6A4DC3F91C7C9D3B978536DFDA6A6E3B8",
+    "windows":  "https://github.com/xgravebornx/pain-tracker-releases/releases/download/v1.5.0/pain-tracker-windows.zip",
+    "windowsSha256":  "6F4EA8C9EE411EB9069B62FBA03EC839A7C6C35F9DB04509DB9ADDFFE65739A1"
+}
