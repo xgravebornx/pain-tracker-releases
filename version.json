@@ -1,9 +1,9 @@
 {
-    "latest":  "1.6.0",
-    "code":  7,
-    "notes":  "Log check-ins as often as you like, each with its time. Edit or delete meds, herbs and doses. New Check for updates button in Settings.",
-    "android":  "https://github.com/xgravebornx/pain-tracker-releases/releases/download/v1.6.0/pain-tracker.apk",
-    "sha256":  "1A042969094B356267A4B1878B1979869CC5970E3FBD449796815F4B33041715",
-    "windows":  "https://github.com/xgravebornx/pain-tracker-releases/releases/download/v1.6.0/pain-tracker-windows.zip",
-    "windowsSha256":  "B2EF4B4C16776350B37BDA4C4B87EF6B5F0F3AD901D906542E0970A5C4997C83"
+    "latest":  "1.7.0",
+    "code":  8,
+    "notes":  "Tap +1 for water, coffee and more: it adds up and remembers when. Drag dots on the body. Patterns now checks the hours before pain, shows what goes together, and looks back from a flare.",
+    "android":  "https://github.com/xgravebornx/pain-tracker-releases/releases/download/v1.7.0/pain-tracker.apk",
+    "sha256":  "5289862FED939C8B041148A91721892A0B854C93BA249B85E397FCACA5B3B6B6",
+    "windows":  "https://github.com/xgravebornx/pain-tracker-releases/releases/download/v1.7.0/pain-tracker-windows.zip",
+    "windowsSha256":  "B3785EA8EEADD87E1D5A50D524044279382C721F9A2A0A345D0964AE2FD6A4B0"
 }
