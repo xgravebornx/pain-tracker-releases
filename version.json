@@ -1,9 +1,9 @@
 {
-    "latest":  "1.7.0",
-    "code":  8,
-    "notes":  "Tap +1 for water, coffee and more: it adds up and remembers when. Drag dots on the body. Patterns now checks the hours before pain, shows what goes together, and looks back from a flare.",
-    "android":  "https://github.com/xgravebornx/pain-tracker-releases/releases/download/v1.7.0/pain-tracker.apk",
-    "sha256":  "5289862FED939C8B041148A91721892A0B854C93BA249B85E397FCACA5B3B6B6",
-    "windows":  "https://github.com/xgravebornx/pain-tracker-releases/releases/download/v1.7.0/pain-tracker-windows.zip",
-    "windowsSha256":  "B3785EA8EEADD87E1D5A50D524044279382C721F9A2A0A345D0964AE2FD6A4B0"
+    "latest":  "1.8.0",
+    "code":  9,
+    "notes":  "Med timers: give a med a timer in hours and your phone lets you know when it is up. Edit or stop a running timer any time.",
+    "android":  "https://github.com/xgravebornx/pain-tracker-releases/releases/download/v1.8.0/pain-tracker.apk",
+    "sha256":  "06EEE0BD27A5C2D2099DD55B3CB8AFC5C5B62AF356AAEA8AA57A097223AFF016",
+    "windows":  "https://github.com/xgravebornx/pain-tracker-releases/releases/download/v1.8.0/pain-tracker-windows.zip",
+    "windowsSha256":  "3FA9D9B27659E7F3483EDC0D8C753CF196315BD8CDFE307D4A475E78D2DE4ABC"
 }
